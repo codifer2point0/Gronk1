@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+redis==5.0.1
+python-dotenv
+email-validator
+httpx
+PyYAML
+python-docx
+pdfplumber
+numpy==1.26.4

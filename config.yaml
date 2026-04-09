@@ -1,0 +1,15 @@
+assistant_name: "Pi"
+openai_model: "gpt-4o-mini"
+
+wakeword:
+  uri: "tcp://wakeword:10400"
+
+whisper:
+  uri: "tcp://whisper:10300"
+
+piper:
+  uri: "tcp://piper:10200"
+
+audio:
+  sample_rate: 16000
+  channels: 1
